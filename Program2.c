@@ -1,0 +1,56 @@
+/////////////////////////////////////////////////////
+/*
+step 1: Understand the problem statement
+step 2: write the algithm
+step 3: Decide the Programming languge
+step 4: write the program
+step 5: Test the program
+*/
+////////////////////////////////////////////////////
+
+//////////////////////////////////////////////////
+//
+// Step 1: understand the problem statement
+//          User is going to  enter any 2 integer
+//          And we have to perform addition
+//                        
+////////////////////////////////////////////////
+
+////////////////////////////////////////////////
+//
+// step 2: write the algithm
+/* 
+   START
+      Accept first number as No1
+      Accept second number as No2
+      Create the varible as Ans to store the result 
+      Perform the addition and store into Ans
+      Display the result from Ans 
+      END
+*/ 
+///////////////////////////////////////////////// 
+
+//////////////////////////////////////////////////
+//      
+//  step 3: Decide the Programming languge
+//          we select C programming 
+//////////////////////////////////////////////////
+
+//////////////////////////////////////////////////
+//
+//  step 4: write the program
+//
+//////////////////////////////////////////////////
+// Solid code book
+// 
+
+#include <stdio.h>
+
+int main()
+{
+    int i = 10, j= 11, k= 0;
+
+    k= i+j;  // Business logic
+    printf("%d\n",k);
+    return 0;
+}
